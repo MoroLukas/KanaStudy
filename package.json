@@ -1,0 +1,14 @@
+{
+  "name": "kana-study-app",
+  "version": "1.0.0",
+  "description": "Applicazione per studiare hiragana e katakana",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "preview": "npm run preview --prefix frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
